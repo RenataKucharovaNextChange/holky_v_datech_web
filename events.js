@@ -122,7 +122,7 @@
 
       const cta = document.createElement('a');
       cta.className = 'btn btn--sm';
-      cta.href = ev.ctaHref || 'index.html#kontakt';
+      cta.href = ev.ctaHref || '/#kontakt';
       cta.textContent = ev.ctaLabel || 'Napsat nám tip';
       if (/^https?:/.test(ev.ctaHref || '')) { cta.target = '_blank'; cta.rel = 'noopener'; }
       body.appendChild(cta);
@@ -133,7 +133,7 @@
 
       const cta = document.createElement('a');
       cta.className = 'btn btn--sm';
-      cta.href = 'index.html#kontakt';
+      cta.href = '/#kontakt';
       cta.textContent = 'Chci upozornění';
       body.appendChild(cta);
     } else {
