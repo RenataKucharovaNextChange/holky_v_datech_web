@@ -25,7 +25,8 @@
     "description": "Přijď se potkat s dalšími ženami z datového světa. Vezmi si deku a něco k jídlu, nebo se občerstvíme v Ponava.cafe – je to na vás.",
     "location": "Lužánky, Brno (u Ponava.cafe)",
     "registrationUrl": "prihlaska.html",
-    "status": "confirmed"
+    "status": "confirmed",
+    "archiveSlug": "meetup-5"
   },
   {
     "id": "mastermind-4",
