@@ -1,5 +1,19 @@
 [
   {
+    "id": "meetup-6",
+    "date": "2027-01-27",
+    "time": "17:30",
+    "durationMinutes": 120,
+    "type": "meetup",
+    "format": "Brno",
+    "title": "holky_v_datech Meetup #6",
+    "topic": "Networking v Brně – místo upřesníme",
+    "description": "Potkáme se jen tak, bez programu a přednášek. Networking, povídání o práci, datech a AI a nové známosti. Přesné místo v Brně pošleme přihlášeným e-mailem a doplníme sem.",
+    "location": "Brno (místo upřesníme)",
+    "registrationUrl": "prihlaska.html",
+    "status": "confirmed"
+  },
+  {
     "id": "mastermind-3",
     "date": "2026-07-08",
     "time": "19:30",
